@@ -6,6 +6,9 @@ streams roll / pitch / yaw / altitude over UART.
 
 <!-- Videoyu bu satirin yerine surukleyip birak -->
 
+https://github.com/user-attachments/assets/bdaa0c9e-3cac-4356-b18f-25e27b4d8a92
+
+
 ## Hardware
 
 | Part | Role | I2C address |
